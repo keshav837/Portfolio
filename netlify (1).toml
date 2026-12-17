@@ -1,0 +1,9 @@
+[build]
+  publish = "."
+
+# keep the function source from being served as a static file
+[[redirects]]
+  from = "/netlify/*"
+  to = "/404"
+  status = 404
+  force = true
